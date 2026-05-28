@@ -1,0 +1,87 @@
+/* Top Bar Icon */
+.today-panel-button {
+    font-weight: bold;
+}
+
+/* Dropdown Container */
+.today-dropdown {
+    border-radius: 16px;
+    background-color: rgba(30, 30, 30, 0.85); /* Dark Glassmorphism */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    padding: 12px;
+    width: 320px;
+}
+
+/* Section Headers */
+.task-section-header {
+    font-size: 14px;
+    font-weight: 800;
+    color: #a0a0a0;
+    padding-bottom: 6px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Task Item */
+.task-item {
+    border-radius: 8px;
+    padding: 8px;
+    transition-duration: 200ms;
+}
+
+.task-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.task-label {
+    font-size: 14px;
+    color: #ffffff;
+    transition-duration: 200ms;
+}
+
+.task-label-completed {
+    color: #6a6a6a;
+    text-decoration-line: line-through;
+}
+
+/* Checkbox & Buttons */
+.task-checkbox, .task-delete-btn {
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+    transition-duration: 150ms;
+}
+
+.task-checkbox:hover {
+    background-color: rgba(100, 200, 100, 0.2);
+}
+
+.task-delete-btn {
+    color: #ff5555;
+    opacity: 0;
+}
+
+.task-item:hover .task-delete-btn {
+    opacity: 1;
+}
+
+.task-delete-btn:hover {
+    background-color: rgba(255, 85, 85, 0.2);
+}
+
+/* Input Field */
+.task-input {
+    border-radius: 8px;
+    padding: 8px 12px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    margin-bottom: 8px;
+}
+
+.task-input:focus {
+    border-color: #3584e4; /* GNOME Blue */
+}

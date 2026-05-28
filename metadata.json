@@ -1,0 +1,10 @@
+{
+  "name": "Today & Tomorrow",
+  "description": "An ultra-lightweight, productivity-focused daily task manager.",
+  "uuid": "today-tomorrow@sumitshresht.dev",
+  "shell-version": [
+    "46", "47", "48", "49", "50"
+  ],
+  "url": "https://github.com/sumitshresht/today-tomorrow",
+  "settings-schema": "org.gnome.shell.extensions.today-tomorrow"
+}
